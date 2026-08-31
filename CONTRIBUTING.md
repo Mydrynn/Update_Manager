@@ -22,9 +22,14 @@ Thank you for your interest in contributing to the Update Manager project! This 
 4. Update documentation as needed
 
 ### Testing
-Run any existing tests to ensure your changes don't break functionality:
+Run the project tests to ensure your changes don't break functionality:
 ```bash
-# Add specific test commands as your project develops
+# Run tests directly
+python tests/test_update_manager.py
+
+# Or using pytest
+pip install -r requirements-dev.txt
+pytest tests/ -v
 ```
 
 ## Submitting Changes
